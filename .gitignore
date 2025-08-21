@@ -1,0 +1,34 @@
+﻿# Build results
+bin/
+obj/
+out/
+
+# Rider / VS Code / Visual Studio
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Others
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Config local
+.env
+
+
+# Temporary files
+Curriculo_Enrique_Cintra.pdf
+emails_teste.csv
