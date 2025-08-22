@@ -38,7 +38,7 @@ using (var sr = new StreamReader(csvPath, Encoding.UTF8))
     while (!sr.EndOfStream)
     {
         var line = sr.ReadLine();
-        if (string.IsNullOrWhiteSpace(line)) continue;
+        if (string.IsNullOrWhiteSpace(line) || line.IndexOf("--") > -1) continue;
 
         // split simples por vírgula; se precisar de CSV complexo, use CsvHelper
         var parts = line.Split(';');
